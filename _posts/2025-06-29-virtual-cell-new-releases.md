@@ -250,6 +250,9 @@ So, it is totally reasonable and necessary to slice and dice the results when ch
 
 *Update 2026 10 18: thanks very much to Ilias, who asked to be credited only by that one name, for claiming 2 of the 4 bounties and improving the rigor of this recap!*
 
+*Update 2026 12 19: thanks to another reader for finding a mistake about the (lack of) significance of YPEL3 in erythroid development.*
+
+
 I will pay you 25 USD via Venmo if you can (patiently!) explain to me a significant factual error that affects a substantive claim within this post. 
 
 - This is at my discretion. 
